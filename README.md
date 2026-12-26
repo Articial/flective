@@ -2,6 +2,10 @@
 
 Flective is a digital growth and intelligence partner. We help businesses **understand → decide → build → grow**.
 
+## What this repository is for
+
+Flective combines a public-facing business website with a separate internal automation workspace. The site communicates the agency's services; the automation files provide a starting point for lead enrichment and workflow orchestration. They are maintained independently so private business inputs do not become part of the published website.
+
 ## Workspace
 
 ```text
